@@ -1,6 +1,6 @@
 # ZDP4 Website
 
-A responsive, multi-page static website for Zirgham Digi Pra4 Pvt Ltd. Built with HTML, CSS and vanilla JavaScript for GitHub Pages.
+A responsive, multi-page static website for Zirgham Digi Pra4 Pvt Ltd — Digital Dreams Delivered. Built with HTML, CSS and vanilla JavaScript for GitHub Pages.
 
 ## Publish on GitHub Pages
 
