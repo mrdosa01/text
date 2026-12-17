@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zdp4.in/sitemap.xml

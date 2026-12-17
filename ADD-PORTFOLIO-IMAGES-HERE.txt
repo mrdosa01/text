@@ -1,0 +1,1 @@
+Place approved project screenshots and thumbnails in this folder. Reference their relative paths in assets/js/portfolio-data.js.
